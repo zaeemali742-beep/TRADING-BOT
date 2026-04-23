@@ -2186,4 +2186,4 @@ if __name__ == '__main__':
     print(f"Webhook: http://0.0.0.0:{Config.DASHBOARD_PORT}/webhook")
     print("="*60 + "\n")
     
-    app.run(host='0.0.0.0', port=Config.DASHBOARD_PORT, debug=False)
+    app.run(host='0.0.0.0', port=Config.DASHBOARD_PORT, debug=False)   
